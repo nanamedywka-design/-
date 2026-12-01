@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО «Вершина» — Изделия из трубы с фланцами в Новосибирске</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайта -->
+    <header>
+        <div class="container">
+            <div class="logo">ООО «Вершина»</div>
+            <nav>
+                <a href="#catalog">Каталог</a>
+                <a href="#contacts">Контакты</a>
+            </nav>
+            <div class="phone">+7 (913) 012-85-04</div> 
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="container">
+           <img src="hero.jpg" alt="Производство в цеху" class="hero-image">
+            <h1>Производство изделий из трубы с фланцами</h1>
+            <h2>Для ЦТП, ИТП, систем отопления, водоснабжения и пожаротушения.</h2>
+            <p class="subtitle">Работаем в Новосибирске и области. Изготовим за 1 день. Дешевле региональных поставщиков.</p>
+            <button class="cta-button" onclick="showInDevelopment()">Рассчитать стоимость</button> <p id="in-dev-note" class="in-dev-note"></p>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="advantages">
+        <div class="container">
+            <h3>Почему застройщики выбирают нас</h3>
+            <div class="adv-grid">
+                <div class="adv-item">
+                    <strong>Скорость</strong>
+                    <p>Изготовление от 24 часов. Часть продукции всегда в наличии.</p>
+                </div>
+                <div class="adv-item">
+                    <strong>Цена</strong>
+                    <p>Нет наценок за логистику из регионов. Работаем напрямую.</p>
+                </div>
+                <div class="adv-item">
+                    <strong>Качество</strong>
+                    <p>Опыт работы в монтаже и производстве более 10 лет.</p>
+                </div>
+                <div class="adv-item">
+                    <strong>Логистика</strong>
+                    <p>Доставка по Новосибирску и области. Отправка в регионы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Каталог -->
+    <section id="catalog" class="catalog">
+        <div class="container">
+            <h3>Наша продукция</h3>
+            <div class="prod-grid">
+                <div class="prod-card">
+                    <h4>Грязевик</h4>
+                    <p class="price">От 5 000 ₽</p>
+                    <p>Для систем отопления и водоснабжения. Диаметры от Ду 50 до Ду 300.</p>
+                </div>
+                <div class="prod-card">
+                    <h4>Ревизия (прочистка)</h4>
+                    <p class="price">От 3 000 ₽</p>
+                    <p>Канализационные и ливневые системы. Любые конфигурации.</p>
+                </div>
+                <div class="prod-card">
+                    <h4>Изделия по чертежам</h4>
+                    <p class="price">Индивидуально</p>
+                    <p>Изготовление деталей трубопровода по индивидуальным чертежам.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Контакты --> <section id="contacts" class="contacts"> <div class="container"> <h3>Контакты</h3> <p><strong>Адрес:</strong> г. Новосибирск, ул. Игарская, 37А</p> <p><strong>Телефон:</strong> +7-913-012-85-04</p> <p><strong>График работы:</strong> пн–пт, с 08:00 до 17:00</p> </div> </section>
+       <!-- Подвал -->
+    <footer> <div class="container"> <a href="https://download.max.ru/" target="_blank" rel="noopener" class="max-link">MAX — написать нам</a> <p>&copy; 2026 ООО «Вершина». Производство в Новосибирске.</p> </div> </footer>
+    <script src="script.js"></script>
+</body>
+</html>
